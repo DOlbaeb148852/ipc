@@ -1,6 +1,6 @@
 # DHT и IPC
 
-Домашнее задание, пара 13. Linux или WSL, `gcc`, `make`, Python 3.9+.
+Linux или WSL, `gcc`, `make`, Python 3.9+.
 
 ## Запуск
 
